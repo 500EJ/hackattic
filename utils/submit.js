@@ -1,0 +1,15 @@
+import "dotenv/config";
+
+const TOKEN = process.env.TOKEN;
+
+export default async function submit(challenge, json) {
+  const response = await fetch(
+    "https://hackattic.com/challenges/" +
+      challenge +
+      "/solve?access_token=" +
+      TOKEN,
+    { method: "POST", body: JSON.stringify(json) }
+  );
+  const data = await response.json();
+  return data;
+}
