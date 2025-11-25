@@ -1,0 +1,23 @@
+{
+  "name": "hackattic",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/500EJ/hackattic#readme",
+  "bugs": {
+    "url": "https://github.com/500EJ/hackattic/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/500EJ/hackattic.git"
+  },
+  "license": "ISC",
+  "author": "Ethan Julius",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
