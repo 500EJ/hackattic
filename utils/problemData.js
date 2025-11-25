@@ -1,4 +1,5 @@
-import "dotenv/config";
+import dotenv from "dotenv";
+dotenv.config({ path: import.meta.dirname + "/../.env", quiet: true });
 
 const TOKEN = process.env.TOKEN;
 
