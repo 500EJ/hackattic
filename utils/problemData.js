@@ -9,5 +9,11 @@ export default async function problemData(challenge) {
       "/problem?access_token=" +
       TOKEN
   );
-  return await response.json();
+
+  const text = await response.text();
+  try {
+    return JSON.parse(text);
+  } catch {
+    return text;
+  }
 }

@@ -10,6 +10,11 @@ export default async function submit(challenge, json) {
       TOKEN,
     { method: "POST", body: JSON.stringify(json) }
   );
-  const data = await response.json();
-  return data;
+
+  const text = await response.text();
+  try {
+    return JSON.parse(text);
+  } catch {
+    return text;
+  }
 }
